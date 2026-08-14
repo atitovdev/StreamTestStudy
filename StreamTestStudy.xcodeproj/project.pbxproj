@@ -1,0 +1,634 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000010000000000000001 /* HaishinKit in Frameworks */ = {isa = PBXBuildFile; productRef = A10000030000000000000001 /* HaishinKit */; };
+		A10000020000000000000001 /* RTMPHaishinKit in Frameworks */ = {isa = PBXBuildFile; productRef = A10000040000000000000001 /* RTMPHaishinKit */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C3478C11302FA60900656FCB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C3478BF2302FA60600656FCB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C3478BF9302FA60600656FCB;
+			remoteInfo = StreamTestStudy;
+		};
+		C3478C1B302FA60900656FCB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C3478BF2302FA60600656FCB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C3478BF9302FA60600656FCB;
+			remoteInfo = StreamTestStudy;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		C3478BFA302FA60600656FCB /* StreamTestStudy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StreamTestStudy.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C3478C10302FA60900656FCB /* StreamTestStudyTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = StreamTestStudyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C3478C1A302FA60900656FCB /* StreamTestStudyUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = StreamTestStudyUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		C3478C22302FA60900656FCB /* Exceptions for "StreamTestStudy" folder in "StreamTestStudy" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = C3478BF9302FA60600656FCB /* StreamTestStudy */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		C3478BFC302FA60600656FCB /* StreamTestStudy */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				C3478C22302FA60900656FCB /* Exceptions for "StreamTestStudy" folder in "StreamTestStudy" target */,
+			);
+			path = StreamTestStudy;
+			sourceTree = "<group>";
+		};
+		C3478C13302FA60900656FCB /* StreamTestStudyTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = StreamTestStudyTests;
+			sourceTree = "<group>";
+		};
+		C3478C1D302FA60900656FCB /* StreamTestStudyUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = StreamTestStudyUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C3478BF7302FA60600656FCB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000001 /* HaishinKit in Frameworks */,
+				A10000020000000000000001 /* RTMPHaishinKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C3478C0D302FA60900656FCB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C3478C17302FA60900656FCB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C3478BF1302FA60600656FCB = {
+			isa = PBXGroup;
+			children = (
+				C3478BFC302FA60600656FCB /* StreamTestStudy */,
+				C3478C13302FA60900656FCB /* StreamTestStudyTests */,
+				C3478C1D302FA60900656FCB /* StreamTestStudyUITests */,
+				C3478BFB302FA60600656FCB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C3478BFB302FA60600656FCB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C3478BFA302FA60600656FCB /* StreamTestStudy.app */,
+				C3478C10302FA60900656FCB /* StreamTestStudyTests.xctest */,
+				C3478C1A302FA60900656FCB /* StreamTestStudyUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C3478BF9302FA60600656FCB /* StreamTestStudy */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C3478C23302FA60900656FCB /* Build configuration list for PBXNativeTarget "StreamTestStudy" */;
+			buildPhases = (
+				C3478BF6302FA60600656FCB /* Sources */,
+				C3478BF7302FA60600656FCB /* Frameworks */,
+				C3478BF8302FA60600656FCB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				C3478BFC302FA60600656FCB /* StreamTestStudy */,
+			);
+			name = StreamTestStudy;
+			packageProductDependencies = (
+				A10000030000000000000001 /* HaishinKit */,
+				A10000040000000000000001 /* RTMPHaishinKit */,
+			);
+			productName = StreamTestStudy;
+			productReference = C3478BFA302FA60600656FCB /* StreamTestStudy.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C3478C0F302FA60900656FCB /* StreamTestStudyTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C3478C28302FA60900656FCB /* Build configuration list for PBXNativeTarget "StreamTestStudyTests" */;
+			buildPhases = (
+				C3478C0C302FA60900656FCB /* Sources */,
+				C3478C0D302FA60900656FCB /* Frameworks */,
+				C3478C0E302FA60900656FCB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C3478C12302FA60900656FCB /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				C3478C13302FA60900656FCB /* StreamTestStudyTests */,
+			);
+			name = StreamTestStudyTests;
+			packageProductDependencies = (
+			);
+			productName = StreamTestStudyTests;
+			productReference = C3478C10302FA60900656FCB /* StreamTestStudyTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		C3478C19302FA60900656FCB /* StreamTestStudyUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C3478C2B302FA60900656FCB /* Build configuration list for PBXNativeTarget "StreamTestStudyUITests" */;
+			buildPhases = (
+				C3478C16302FA60900656FCB /* Sources */,
+				C3478C17302FA60900656FCB /* Frameworks */,
+				C3478C18302FA60900656FCB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C3478C1C302FA60900656FCB /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				C3478C1D302FA60900656FCB /* StreamTestStudyUITests */,
+			);
+			name = StreamTestStudyUITests;
+			packageProductDependencies = (
+			);
+			productName = StreamTestStudyUITests;
+			productReference = C3478C1A302FA60900656FCB /* StreamTestStudyUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C3478BF2302FA60600656FCB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					C3478BF9302FA60600656FCB = {
+						CreatedOnToolsVersion = 26.0;
+					};
+					C3478C0F302FA60900656FCB = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = C3478BF9302FA60600656FCB;
+					};
+					C3478C19302FA60900656FCB = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = C3478BF9302FA60600656FCB;
+					};
+				};
+			};
+			buildConfigurationList = C3478BF5302FA60600656FCB /* Build configuration list for PBXProject "StreamTestStudy" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C3478BF1302FA60600656FCB;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A10000050000000000000001 /* XCRemoteSwiftPackageReference "HaishinKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C3478BFB302FA60600656FCB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C3478BF9302FA60600656FCB /* StreamTestStudy */,
+				C3478C0F302FA60900656FCB /* StreamTestStudyTests */,
+				C3478C19302FA60900656FCB /* StreamTestStudyUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C3478BF8302FA60600656FCB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C3478C0E302FA60900656FCB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C3478C18302FA60900656FCB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C3478BF6302FA60600656FCB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C3478C0C302FA60900656FCB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C3478C16302FA60900656FCB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C3478C12302FA60900656FCB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C3478BF9302FA60600656FCB /* StreamTestStudy */;
+			targetProxy = C3478C11302FA60900656FCB /* PBXContainerItemProxy */;
+		};
+		C3478C1C302FA60900656FCB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C3478BF9302FA60600656FCB /* StreamTestStudy */;
+			targetProxy = C3478C1B302FA60900656FCB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		C3478C24302FA60900656FCB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 55933XV5FS;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = StreamTestStudy/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = StreamTestStudy;
+				INFOPLIST_KEY_NSCameraUsageDescription = "StreamTestStudy uses the camera to preview and broadcast your video.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "StreamTestStudy uses the microphone to add audio to your broadcast.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.atitov.StreamTestStudy;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		C3478C25302FA60900656FCB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 55933XV5FS;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = StreamTestStudy/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = StreamTestStudy;
+				INFOPLIST_KEY_NSCameraUsageDescription = "StreamTestStudy uses the camera to preview and broadcast your video.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "StreamTestStudy uses the microphone to add audio to your broadcast.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.atitov.StreamTestStudy;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		C3478C26302FA60900656FCB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 55933XV5FS;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C3478C27302FA60900656FCB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 55933XV5FS;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C3478C29302FA60900656FCB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 55933XV5FS;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.atitov.StreamTestStudyTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/StreamTestStudy.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/StreamTestStudy";
+			};
+			name = Debug;
+		};
+		C3478C2A302FA60900656FCB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 55933XV5FS;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.atitov.StreamTestStudyTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/StreamTestStudy.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/StreamTestStudy";
+			};
+			name = Release;
+		};
+		C3478C2C302FA60900656FCB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 55933XV5FS;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.atitov.StreamTestStudyUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = StreamTestStudy;
+			};
+			name = Debug;
+		};
+		C3478C2D302FA60900656FCB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 55933XV5FS;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.atitov.StreamTestStudyUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = StreamTestStudy;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C3478BF5302FA60600656FCB /* Build configuration list for PBXProject "StreamTestStudy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C3478C26302FA60900656FCB /* Debug */,
+				C3478C27302FA60900656FCB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C3478C23302FA60900656FCB /* Build configuration list for PBXNativeTarget "StreamTestStudy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C3478C24302FA60900656FCB /* Debug */,
+				C3478C25302FA60900656FCB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C3478C28302FA60900656FCB /* Build configuration list for PBXNativeTarget "StreamTestStudyTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C3478C29302FA60900656FCB /* Debug */,
+				C3478C2A302FA60900656FCB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C3478C2B302FA60900656FCB /* Build configuration list for PBXNativeTarget "StreamTestStudyUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C3478C2C302FA60900656FCB /* Debug */,
+				C3478C2D302FA60900656FCB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A10000050000000000000001 /* XCRemoteSwiftPackageReference "HaishinKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/HaishinKit/HaishinKit.swift";
+			requirement = {
+				kind = exactVersion;
+				version = 2.2.5;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A10000030000000000000001 /* HaishinKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A10000050000000000000001 /* XCRemoteSwiftPackageReference "HaishinKit" */;
+			productName = HaishinKit;
+		};
+		A10000040000000000000001 /* RTMPHaishinKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A10000050000000000000001 /* XCRemoteSwiftPackageReference "HaishinKit" */;
+			productName = RTMPHaishinKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = C3478BF2302FA60600656FCB /* Project object */;
+}
